@@ -275,7 +275,7 @@ function App() {
 
                 <p className="bottom-note">
                   Tujhe shayad ye sab normal lagta hoga, but mujhe teri
-                  ye chhoti-chhoti things bohot adorable lagti hain.{' '}
+                  ye chhoti-chhoti things bohot adorable lagti hai.{' '}
                   <b>Never stop being you, Kuhi! ❤️</b>
                 </p>
               </>
@@ -295,7 +295,7 @@ function App() {
 
                 <div className="letter">
                   <p>
-                    Iss saal bas itna chahta hoon ki tu khush rahe,
+                    Is saal bas itna chahta hoon ki tu khush rahe,
                     apne dreams pure kare aur life mein boht aage
                     badhe.
                   </p>
@@ -303,7 +303,7 @@ function App() {
                   <p>
                     Tujhe jo karna hai kar apne mnn ka, London ja tu, teri
                     treatment achhe se ho aur tu ekdum fit ho jaye.
-                    Phir toh apni favourite cheezein aur bhi maze se
+                    Phir toh apni favourite dishes aur bhi maze se
                     kha sakti hai (vo toh abhi bhi khati hi hai hehe). 😂
                   </p>
 
@@ -314,7 +314,7 @@ function App() {
 
                   <p>
                     Aur haan, har step par tera Nisi tujhe cheer karne
-                    ke liye yahin hai!
+                    ke liye yahi hai!
                   </p>
                 </div>
 
